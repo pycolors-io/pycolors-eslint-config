@@ -1,5 +1,11 @@
 # @pycolors/eslint-config
 
+## 1.0.10
+
+### Patch Changes
+
+- 3d452de: Update the shared ESLint configuration to globals 17.14.0 to recognize the latest browser and worker global identifiers.
+
 ## 1.0.9
 
 ### Patch Changes
