@@ -1,5 +1,11 @@
 # @pycolors/eslint-config
 
+## 1.0.11
+
+### Patch Changes
+
+- 25635a4: Update typescript-eslint to 8.77.0 in the shared ESLint configuration.
+
 ## 1.0.10
 
 ### Patch Changes
