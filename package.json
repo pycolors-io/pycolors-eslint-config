@@ -1,6 +1,6 @@
 {
   "name": "@pycolors/eslint-config",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "description": "Production-ready ESLint configs for Next.js, React, TypeScript and Turborepo projects.",
   "private": false,
   "type": "module",
@@ -49,7 +49,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-turbo": "^2.11.13",
     "globals": "^17.14.0",
-    "typescript-eslint": "^8.50.0"
+    "typescript-eslint": "^8.77.0"
   },
   "devDependencies": {
     "eslint": "^9.39.5",
